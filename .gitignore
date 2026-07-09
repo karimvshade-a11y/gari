@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.gari.db*
+gari-report.json
+.gari.faiss*
+ui/node_modules/
+dist/
+build/
+*.spec.bak
+.venv/

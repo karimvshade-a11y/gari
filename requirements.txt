@@ -1,0 +1,11 @@
+tree-sitter>=0.23
+tree-sitter-typescript>=0.23
+networkx>=3.0
+fastapi>=0.110
+uvicorn>=0.29
+pywebview>=5.0
+# optional — enables FAISS semantic search for fuzzy flow questions:
+# sentence-transformers>=3.0
+# faiss-cpu>=1.8
+tree-sitter-python>=0.23
+tree-sitter-java>=0.23

@@ -1,0 +1,6 @@
+{
+  "compilerOptions": {
+    "baseUrl": "src",
+    "paths": { "@/*": ["./*"] } // alias with a comment, trailing comma test,
+  },
+}
